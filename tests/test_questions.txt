@@ -1,0 +1,27 @@
+Şahzadə haqqında qısa məlumat ver.
+Şahzadə Mustafayev kimdir?
+Şahzadə Mustafayev haralıdır?
+Şahzadə Mustafayev hansı il təvəllüdlüdür?
+Şahzadə Mustafayev hansı sahələrlə maraqlanır?
+Şahzadə Mustafayev süni intellektlə maraqlanır?
+Şahzadə Mustafayev RAG ilə maraqlanır?
+Şahzadə Mustafayev FastAPI ilə maraqlanır?
+Şahzadə Mustafayev macOS tətbiqləri ilə maraqlanır?
+Şahzadənin əsas layihə xətti necə adlanır?
+Sahzade AI nədir?
+Sahzade AI layihəsində nə qurulur?
+Sahzade AI layihəsinin V1 mərhələsində nə edildi?
+V2 mərhələsində nə edildi?
+V3 mərhələsində nə hazırlandı?
+V4 mərhələsində nə quruldu?
+V5 mərhələsində nə hazırlandı?
+V6 mərhələsinin məqsədi nədir?
+RAG sisteminin məqsədi nədir?
+Bu sənəd nə üçün hazırlanıb?
+Şahzadə hansı universitetdə oxuyur?
+Şahzadənin telefon nömrəsi nədir?
+Şahzadənin e-poçt ünvanı nədir?
+Şahzadə hansı şirkətdə işləyir?
+Şahzadənin GPA balı neçədir?
+Şahzadə hansı ölkədə yaşayır?
+Şahzadənin sevdiyi proqramlaşdırma dili nədir?

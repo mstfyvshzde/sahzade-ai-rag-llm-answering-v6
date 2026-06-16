@@ -1,0 +1,25 @@
+Şahzadə Mustafayev haqqında daxili test sənədidir.
+
+Bu sənəd RAG sisteminin lokal sənəddən məlumat tapıb cavab yaratmasını yoxlamaq üçün hazırlanmış nümunə sənəddir.
+
+Şahzadə Mustafayev 2006-cı il təvəllüdlüdür.
+
+Şahzadə Mustafayev Şəkidəndir.
+
+Şahzadə Mustafayev süni intellekt, yerli LLM sistemləri, RAG, fine-tuning, FastAPI və macOS tətbiqləri ilə maraqlanır.
+
+Onun əsas layihə xətti Sahzade AI adlanır.
+
+Sahzade AI layihəsində lokal süni intellekt köməkçisi mərhələ-mərhələ qurulur.
+
+Sahzade AI layihəsinin V1 mərhələsində LoRA fine-tuning testi edildi.
+
+V2 mərhələsində fine-tuned adapter FastAPI backend ilə işlədildi.
+
+V3 mərhələsində browser-based chat UI hazırlandı.
+
+V4 mərhələsində feedback və evaluation sistemi quruldu.
+
+V5 mərhələsində sadə RAG document chat sistemi hazırlandı.
+
+V6 mərhələsinin məqsədi RAG ilə tapılan məlumatları lokal LLM-ə verib daha yaxşı cavab yaratmaqdır.
